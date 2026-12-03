@@ -14,4 +14,12 @@ body {
   border-right: 1px solid #303030;
   height: 100vh;
   width: 14%;
+}
+.sidebar .sidebar-toolbar {
+  border: 1px solid red;
+  display: flex;
+  justify-content: space-between;
+  box-sizing: border-box;
+  padding-left: 14px;
+  padding-right: 14px;
 }/*# sourceMappingURL=style.css.map */
