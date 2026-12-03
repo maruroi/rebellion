@@ -20,6 +20,15 @@ body {
   display: flex;
   justify-content: space-between;
   box-sizing: border-box;
-  padding-left: 14px;
-  padding-right: 14px;
+  padding-left: 1.5556vh;
+  padding-right: 1.5556vh;
+}
+.sidebar .sidebar-toolbar .icon-button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+.sidebar .sidebar-toolbar .icon-button img {
+  filter: invert(0.6);
 }/*# sourceMappingURL=style.css.map */
