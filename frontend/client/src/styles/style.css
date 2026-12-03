@@ -1,7 +1,12 @@
+* {
+  text-decoration: none;
+}
+
 body {
   background-color: #181818;
   margin: 0;
   padding: auto;
+  color: #fff;
 }
 
 .sidebar {
