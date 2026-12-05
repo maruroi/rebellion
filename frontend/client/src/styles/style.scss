@@ -14,14 +14,16 @@ body {
     border-right: 1px solid #303030;
     height: 100vh;
     width: 14%;
+    box-sizing: border-box;
+    padding-top: 10px;
 
     .sidebar-toolbar {
-        border: 1px solid red;
         display: flex;
         justify-content: space-between;
         box-sizing: border-box;
         padding-left: 1.5556vh;
         padding-right: 1.5556vh;
+        margin-bottom: 10px;
 
         .icon-button {
             background: none;
@@ -31,7 +33,50 @@ body {
 
             img {
                 filter: invert(0.6);
+                width: 25px;
+                height: 18px;
             }
         }
     }
+
+    .search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-sizing: border-box;
+    height: 32px;
+    margin: 0 10px;
+    padding: 0 6px 0 8px;
+    background-color: #202020;
+    border: 1px solid #373735;
+    border-radius: 6px;
+
+    &:hover,
+    &:focus-within {
+        background-color: #2f2f2f;
+        border-color: #414141;
+    }
+
+    .search-input {
+        flex: 1;
+        min-width: 0;
+        border: none;
+        outline: none;
+        background: transparent;
+        color: #fff;
+        font-size: 14px;
+
+        &::placeholder {
+            color: #7d7a75;
+        }
+    }
+
+    .search-shortcut {
+        background-color: #373735;
+        padding: 2px 6px;
+        border-radius: 4px;
+        font-size: 11px;
+        color: #b0b0b0;
+    }
+}
 }
